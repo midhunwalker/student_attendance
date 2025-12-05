@@ -1,0 +1,9 @@
+/assets/uploads/
+/vendor/
+/*.log
+*.zip
+*.tar.gz
+.DS_Store
+.env
+config.php
+db_connect.php
